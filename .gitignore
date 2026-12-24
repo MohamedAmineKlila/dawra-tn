@@ -1,0 +1,26 @@
+# Secrets — environment variables only
+.env
+.env.local
+.env.*.local
+!*.env.example
+
+# Dependencies and build output
+node_modules/
+dist/
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Runtime state
+*.db
+*.db-shm
+*.db-wal
+logs/
+*.log
+
+# Generated preview renders and editor/OS cruft
+presentation/preview/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,87 @@
+DAWRA TN
+دَوْرة تونس
+
+Smarter Routes. Faster Deliveries.
+Better Business.
+
+OPERATIONS
+Dashboard
+Orders
+1
+Route Optimizer
+AI Predictions
+Delivery Schedule
+Tracking
+INTELLIGENCE
+Historical Data
+Analytics
+PROJECT
+Development Journey
+Settings
+MA
+Mohamed Amine Klila
+Admin
+Sign out
+MARCHÉ EXPRESS TUNIS
+Development Journey
+AI Live
+Maps · Google
+1
+MA
+PROJECT · METHODOLOGY
+Dawra Development Journey
+
+The four pitstops that took DAWRA TN from a problem statement to a business-ready product — objectives, activities, deliverables, validation and evidence, tracked live from the project database.
+
+Refresh
+OVERALL PROGRESS
+63%
+DAWRA TN is delivered through four sequential project pitstops.
+Pitstop 1 · Problem Definition
+Pitstop 4 · Business Readiness
+P1 · 100%
+P2 · 100%
+P3 · 50%
+P4 · 0%
+Pitstop 1 · Problem Definition & Verification
+Completed
+10/10 items
+100%
+▸
+Pitstop 2 · Problem Validation & AI Experimentation
+Completed
+11/11 items
+100%
+▸
+3
+Pitstop 3 · Prototype Development
+In Progress
+6/12 items
+50%
+▾
+OBJECTIVE
+Build the 9 agreed application modules
+ACTIVITIES
+Authentication & user management
+Business, customer & operator management
+Order management
+AI delay prediction integration
+Route optimisation (2–3 stops)
+Scheduling, tracking, history, analytics
+Dashboard & visualisation
+DELIVERABLES
+Working application
+Initial testing report
+VALIDATION
+Prototype demonstration
+EVIDENCE
+Pitstop 3 evidence
+Started 2026-10-19 13:49:16 · Completed —
+Items 6 of 12 done
+4
+Pitstop 4 · Final Validation & Business Readiness
+Not Started
+0/10 items
+0%
+▸
+This timeline is backed by the pitstops and pitstop_items tables — the same data the API serves at GET /api/pitstops. Progress shown here is the project's own recorded status, not an external certification.

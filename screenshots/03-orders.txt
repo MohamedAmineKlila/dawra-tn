@@ -1,0 +1,308 @@
+DAWRA TN
+دَوْرة تونس
+
+Smarter Routes. Faster Deliveries.
+Better Business.
+
+OPERATIONS
+Dashboard
+Orders
+1
+Route Optimizer
+AI Predictions
+Delivery Schedule
+Tracking
+INTELLIGENCE
+Historical Data
+Analytics
+PROJECT
+Development Journey
+Settings
+MA
+Mohamed Amine Klila
+Admin
+Sign out
+MARCHÉ EXPRESS TUNIS
+Orders
+AI Live
+Maps · Google
+1
+MA
+MODULE 2 · ORDER MANAGEMENT
+Orders
+
+Create, track and update delivery orders. Status moves follow a controlled workflow — pending → scheduled → in_progress → delivered.
+
+＋ New order
+Total orders
+260
+in this workspace
+Delivered
+216
+100% on time
+Delayed
+24
+9.2% of volume
+In progress
+2
+scheduled + active
+All statuses
+Pending
+Scheduled
+In progress
+Delivered
+Delayed
+Cancelled
+All risk levels
+Low risk
+Medium risk
+High risk
+All districts
+Tunis
+Ariana
+Ben Arous
+Manouba
+Radès
+Ben Salem
+Ettadhamen
+Megrine
+Cherguia
+El Ouedina
+La Marsa
+Gammarth
+Le Bardo
+Carthage
+El Manar
+Ennasr
+Newest first
+Oldest first
+Promised time
+Distance from depot
+Highest risk
+260 results
+REFERENCE	CUSTOMER	ADDRESS	PROMISED	DISTANCE	RISK	STATUS	ACTIONS
+
+DWR-2026-0107
+17 Dec 2026
+	
+Hiba Rekik
++216 25 589013
+	
+98 Avenue de la Liberté, El Attaria
+El Attaria
+	17:56	10 km	Low	Scheduled	
+Start
+Open
+
+DWR-2026-0065
+17 Dec 2026
+	
+Tarek Khemiri
++216 22 567121
+	
+4 Rue Palestine, La Marsa
+La Marsa
+	17:33	21.7 km	Medium	Scheduled	
+Start
+Open
+
+DWR-2026-0038
+14 Dec 2026
+	
+Lina Saidi
++216 25 960161
+	
+76 Rue de la Jeunesse, Manouba
+Manouba
+	16:48	13.2 km	Low	Delivered	
+Open
+
+DWR-2026-0152
+13 Dec 2026
+	
+Hatem Cherif
++216 27 823635
+	
+16 Avenue de la Liberté, La Marsa
+La Marsa
+	13:41	22.4 km	Low	Delivered	
+Open
+
+DWR-2026-0145
+13 Dec 2026
+	
+Karim Sfari
++216 53 907757
+	
+32 Rue de la Jeunesse, Ben Arous
+Ben Arous
+	15:27	8.3 km	Medium	Delayed	
+Open
+
+DWR-2026-0150
+12 Dec 2026
+	
+Tarek Ouertani
++216 93 389499
+	
+83 Avenue Habib Thameur, La Marsa
+La Marsa
+	12:38	20.4 km	Medium	Delivered	
+Open
+
+DWR-2026-0105
+11 Dec 2026
+	
+Rania Khemiri
++216 53 759343
+	
+40 Rue de Marseille, Ariana
+Ariana
+	18:20	10.7 km	Medium	Delivered	
+Open
+
+DWR-2026-0236
+10 Dec 2026
+	
+Tarek Ouertani
++216 93 389499
+	
+83 Avenue Habib Thameur, La Marsa
+La Marsa
+	08:18	20.1 km	Medium	Delayed	
+Open
+
+DWR-2026-0017
+09 Dec 2026
+	
+Nour Ayari
++216 27 902166
+	
+75 Avenue Farhat Hached, El Attaria
+El Attaria
+	14:29	9.2 km	Low	Delivered	
+Open
+
+DWR-2026-0239
+07 Dec 2026
+	
+Slim Brahimi
++216 98 798994
+	
+85 Rue de la Liberté, Radès
+Radès
+	21:16	13.3 km	Low	Delivered	
+Open
+
+DWR-2026-0142
+07 Dec 2026
+	
+Hatem Cherif
++216 27 823635
+	
+16 Avenue de la Liberté, La Marsa
+La Marsa
+	15:05	22.9 km	High	Delayed	
+Open
+
+DWR-2026-0260
+07 Dec 2026
+	
+Lina Dhaouadi
++216 20 756604
+	
+105 Avenue Hédi Nouira, La Marsa
+La Marsa
+	09:16	21.9 km	Low	Delivered	
+Open
+
+DWR-2026-0174
+06 Dec 2026
+	
+Lina Ouertani
++216 20 695103
+	
+42 Avenue 14 Janvier, El Manar
+El Manar
+	16:17	3 km	Low	Delivered	
+Open
+
+DWR-2026-0127
+06 Dec 2026
+	
+Lina Saidi
++216 25 960161
+	
+76 Rue de la Jeunesse, Manouba
+Manouba
+	12:52	13.6 km	Low	Cancelled	
+Open
+
+DWR-2026-0053
+06 Dec 2026
+	
+Sara Ouertani
++216 93 927307
+	
+2 Rue de Béja, Sidi Bou Saïd
+Sidi Bou Saïd
+	07:12	22.1 km	Low	Delivered	
+Open
+
+DWR-2026-0243
+05 Dec 2026
+	
+Fares Zouari
++216 93 368052
+	
+111 Avenue Hédi Chaker, Manouba
+Manouba
+	09:20	9.7 km	Low	Delivered	
+Open
+
+DWR-2026-0181
+04 Dec 2026
+	
+Hatem Cherif
++216 27 823635
+	
+16 Avenue de la Liberté, La Marsa
+La Marsa
+	20:11	23.2 km	Medium	Delivered	
+Open
+
+DWR-2026-0196
+04 Dec 2026
+	
+Lina Saidi
++216 25 960161
+	
+76 Rue de la Jeunesse, Manouba
+Manouba
+	11:52	13.9 km	Medium	Delivered	
+Open
+
+DWR-2026-0188
+03 Dec 2026
+	
+Ines Sfari
++216 55 982592
+	
+40 Rue de la Liberté, Ben Arous
+Ben Arous
+	16:11	11.1 km	Low	Delivered	
+Open
+
+DWR-2026-0221
+02 Dec 2026
+	
+Rim Zouari
++216 20 724443
+	
+30 Rue d’Espagne, La Marsa
+La Marsa
+	20:51	21.5 km	Medium	Delivered	
+Open
+Page 1 of 13 · 260 orders
+Prev
+Next

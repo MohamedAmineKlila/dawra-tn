@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 96" width="360" height="96" role="img" aria-label="DAWRA TN — دَوْرة تونس">
+  <!-- DAWRA TN — horizontal lockup: mark + wordmark + Arabic name -->
+  <defs>
+    <linearGradient id="dawra-pin" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2dd4bf"/>
+      <stop offset="100%" stop-color="#0ea5a4"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(4 16) scale(1)">
+    <rect width="64" height="64" rx="16" fill="#0B2545"/>
+    <path d="M32 13c-8.4 0-15.2 6.6-15.2 14.8C16.8 39.4 32 51 32 51s15.2-11.6 15.2-23.2C47.2 19.6 40.4 13 32 13z" fill="url(#dawra-pin)"/>
+    <circle cx="32" cy="27.5" r="5.6" fill="#fff"/>
+    <path d="M13 45.5c6-6 12 4 18-2s12 4 19-2.5" stroke="#F59E0B" stroke-width="3.6" fill="none" stroke-linecap="round"/>
+  </g>
+  <text x="84" y="46" font-family="Bahnschrift SemiBold Condensed, Bahnschrift, 'Segoe UI', sans-serif"
+        font-size="34" font-weight="700" fill="#0B2545" letter-spacing="1.5">DAWRA TN</text>
+  <text x="85" y="70" font-family="'Segoe UI', sans-serif" font-size="17" fill="#0ea5a4"
+        direction="rtl">دَوْرة تونس</text>
+  <text x="234" y="70" font-family="'Cascadia Mono', Consolas, monospace" font-size="8.5"
+        fill="#7c8aa0" letter-spacing="1.1">SMARTER ROUTES ·</text>
+  <text x="234" y="83" font-family="'Cascadia Mono', Consolas, monospace" font-size="8.5"
+        fill="#7c8aa0" letter-spacing="1.1">FASTER DELIVERIES</text>
+</svg>

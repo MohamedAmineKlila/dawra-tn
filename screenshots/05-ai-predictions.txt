@@ -1,0 +1,120 @@
+DAWRA TN
+دَوْرة تونس
+
+Smarter Routes. Faster Deliveries.
+Better Business.
+
+OPERATIONS
+Dashboard
+Orders
+1
+Route Optimizer
+AI Predictions
+Delivery Schedule
+Tracking
+INTELLIGENCE
+Historical Data
+Analytics
+PROJECT
+Development Journey
+Settings
+MA
+Mohamed Amine Klila
+Admin
+Sign out
+MARCHÉ EXPRESS TUNIS
+AI Predictions
+AI Live
+Maps · Google
+1
+MA
+MODULE 4 · AI DELAY PREDICTION
+AI Predictions
+
+A scikit-learn model trained on historical delivery records estimates the probability that a delivery will be late, and explains which factors drove the score. Every result states whether it came from the live model or the offline fallback.
+
+Refresh
+Backfill predictions
+Live ML service connected
+Live predictions served by the Python ML service.
+ENDPOINT
+http://127.0.0.1:5001
+MODE
+ai_service
+Accuracy:
+0.76
+F1:
+0.681
+Pr Auc:
+0.665
+Precision:
+0.585
+Recall:
+0.816
+Roc Auc:
+0.795
+trained 23 Dec, 12:17
+What-if predictor
+Risk insights
+Prediction log (40)
+Predict a delivery
+District
+Tunis
+Ariana
+Ben Arous
+Manouba
+Radès
+Ben Salem
+Ettadhamen
+Megrine
+La Marsa
+Carthage
+Le Bardo
+Ennasr
+Distance (km)
+Day of week
+Monday
+Tuesday
+Wednesday
+Thursday
+Friday
+Saturday
+Sunday
+Hour of day (12:00)
+Items count
+Vehicle
+Motorcycle
+Car
+Van
+Bicycle
+Traffic level
+Low
+Medium
+High
+Weather
+Clear
+Cloudy
+Rain
+Storm
+Service type
+Same day
+Next day
+Express
+Standard
+ 
+Predict delay risk
+RISK THRESHOLDS
+Low
+< 35%
+Medium
+35–65%
+High
+≥ 65%
+
+Thresholds are fixed configuration values, documented in the Model Report — not tuned on live business outcomes.
+
+HONEST LIMITS
+Trained on the historical delivery dataset; new records are imported through Historical Data.
+Top models score within noise of each other at this evaluation size.
+Explanations come from a linear surrogate fitted to the model outputs.
+Decision support only — dispatchers stay in the loop.

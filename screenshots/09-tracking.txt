@@ -1,0 +1,298 @@
+DAWRA TN
+دَوْرة تونس
+
+Smarter Routes. Faster Deliveries.
+Better Business.
+
+OPERATIONS
+Dashboard
+Orders
+1
+Route Optimizer
+AI Predictions
+Delivery Schedule
+Tracking
+INTELLIGENCE
+Historical Data
+Analytics
+PROJECT
+Development Journey
+Settings
+MA
+Mohamed Amine Klila
+Admin
+Sign out
+MARCHÉ EXPRESS TUNIS
+Tracking
+AI Live
+Maps · Google
+1
+MA
+MODULE 7 · DELIVERY TRACKING
+Tracking
+
+Status monitoring based on operator updates and the planned schedule — not live GPS telemetry.
+
+Refresh
+Active deliveries
+26
+scheduled · in progress · delayed
+In progress
+0
+2 waiting
+Delayed / overdue
+26
+past promised time or flagged
+Delivered today
+0
+2026-12-24
+Live board
+Delayed (26)
+History
+Event feed
+Active deliveries
+positions are planned stops, not GPS
+ORDER	OPERATOR	SCHEDULED	ROUTE	STATUS	UPDATE
+
+DWR-2026-0207
+Zayneb Bouzid · Megrine
+	
+Rim Chérif
+	2026-07-18 —	—	Delayed
+promised 14:33
+	
+
+DWR-2026-0043
+Amine Ferchichi · El Manar
+	
+Mehdi Khemiri
+	2026-07-26 —	—	Delayed
+promised 10:36
+	
+
+DWR-2026-0216
+Lina Dhaouadi · La Marsa
+	
+Cyrine Makni
+	2026-07-26 —	—	Delayed
+promised 16:21
+	
+
+DWR-2026-0078
+Rania Mansour · La Marsa
+	
+Hatem Bouzid
+	2026-08-01 —	—	Delayed
+promised 16:56
+	
+
+DWR-2026-0116
+Adel Brahimi · Ettadhamen
+	
+Rim Chérif
+	2026-08-13 —	—	Delayed
+promised 12:01
+	
+
+DWR-2026-0056
+Adel Khemiri · Ennasr
+	
+Sonia Ferchichi
+	2026-08-19 —	—	Delayed
+promised 14:11
+	
+
+DWR-2026-0071
+Tarek Mansour · Sidi Bou Saïd
+	
+Walid Yahiaoui
+	2026-08-29 —	—	Delayed
+promised 13:21
+	
+
+DWR-2026-0157
+Ons Ayari · Manouba
+	
+Hatem Bouzid
+	2026-08-30 —	—	Delayed
+promised 17:45
+	
+
+DWR-2026-0173
+Omar Rekik · Tunis
+	
+Rim Chérif
+	2026-08-30 —	—	Delayed
+promised 15:30
+	
+
+DWR-2026-0085
+Walid Gharbi · Tunis
+	
+Walid Yahiaoui
+	2026-09-08 —	—	Delayed
+promised 15:59
+	
+
+DWR-2026-0222
+Ons Naceur · Ben Arous
+	
+Walid Yahiaoui
+	2026-09-17 —	—	Delayed
+promised 16:41
+	
+
+DWR-2026-0106
+Fares Zouari · Manouba
+	
+Hatem Bouzid
+	2026-10-08 —	—	Delayed
+promised 17:11
+	
+
+DWR-2026-0124
+Rania Ayari · Ennasr
+	
+Hatem Bouzid
+	2026-10-13 —	—	Delayed
+promised 18:41
+	
+
+DWR-2026-0154
+Lina Dhaouadi · La Marsa
+	
+Walid Yahiaoui
+	2026-10-22 —	—	Delayed
+promised 16:25
+	
+
+DWR-2026-0249
+Zayneb Bouzid · Megrine
+	
+Mehdi Khemiri
+	2026-10-30 —	—	Delayed
+promised 13:28
+	
+
+DWR-2026-0117
+Slim Brahimi · Radès
+	
+Sonia Ferchichi
+	2026-11-06 —	—	Delayed
+promised 07:28
+	
+
+DWR-2026-0172
+Sara Ouertani · Sidi Bou Saïd
+	
+Walid Yahiaoui
+	2026-11-16 —	—	Delayed
+promised 15:03
+	
+
+DWR-2026-0246
+Selma Ben Salah · Megrine
+	
+Cyrine Makni
+	2026-11-17 —	—	Delayed
+promised 12:00
+	
+
+DWR-2026-0129
+Karim Gharbi · Ben Arous
+	
+Cyrine Makni
+	2026-11-24 —	—	Delayed
+promised 14:39
+	
+
+DWR-2026-0160
+Adel Brahimi · Ettadhamen
+	
+Sonia Ferchichi
+	2026-11-27 —	—	Delayed
+promised 19:48
+	
+
+DWR-2026-0234
+Hiba Ben Salah · Sidi Mediene
+	
+Hatem Bouzid
+	2026-11-27 —	—	Delayed
+promised 14:53
+	
+
+DWR-2026-0142
+Hatem Cherif · La Marsa
+	
+Rim Chérif
+	2026-12-07 —	—	Delayed
+promised 15:05
+	
+
+DWR-2026-0236
+Tarek Ouertani · La Marsa
+	
+Cyrine Makni
+	2026-12-10 —	—	Delayed
+promised 08:18
+	
+
+DWR-2026-0145
+Karim Sfari · Ben Arous
+	
+Cyrine Makni
+	2026-12-13 —	—	Delayed
+promised 15:27
+	
+
+DWR-2026-0107
+Hiba Rekik · El Attaria
+	
+Walid Yahiaoui
+	2026-12-17 —	—	Scheduled
+promised 17:56
+	
+Start
+Delay
+
+DWR-2026-0065
+Tarek Khemiri · La Marsa
+	
+Sonia Ferchichi
+	2026-12-17 —	—	Scheduled
+promised 17:33
+	
+Start
+Delay
+Google Maps — live
+⌂
+Map
+Satellite
+Keyboard shortcuts
+Map data ©2026 Google
+Terms
+Depot / origin
+Optimised stop sequence
+Delayed
+Delivered
+Operators on shift
+Cyrine Makni
+motorcycle · 0 stops today
+Idle
+Hatem Bouzid
+motorcycle · 0 stops today
+Idle
+Mehdi Khemiri
+motorcycle · 0 stops today
+Idle
+Rim Chérif
+car · 0 stops today
+Idle
+Sonia Ferchichi
+van · 0 stops today
+Idle
+Walid Yahiaoui
+bicycle · 0 stops today
+Idle
+Not live GPS. Status monitoring based on operator updates and the planned schedule — not live GPS telemetry. Coordinates shown are the planned delivery points recorded in the schedule.

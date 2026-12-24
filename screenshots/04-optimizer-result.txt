@@ -1,0 +1,113 @@
+DAWRA TN
+دَوْرة تونس
+
+Smarter Routes. Faster Deliveries.
+Better Business.
+
+OPERATIONS
+Dashboard
+Orders
+1
+Route Optimizer
+AI Predictions
+Delivery Schedule
+Tracking
+INTELLIGENCE
+Historical Data
+Analytics
+PROJECT
+Development Journey
+Settings
+MA
+Mohamed Amine Klila
+Admin
+Sign out
+MARCHÉ EXPRESS TUNIS
+Route Optimizer
+AI Live
+Maps · Google
+1
+MA
+MODULE 5 · ROUTE OPTIMIZATION
+Route Optimizer
+
+Pick 2–3 (up to 12) delivery stops and let Dawra compare a manual sequence against nearest-neighbour, 2-opt and exhaustive brute force. Every algorithm's result is shown — no black boxes.
+
+Run benchmark
+1 · Build a route
+2 · Result & comparison
+3 · Saved routes (12)
+Distance before optimisation
+54.2 km
+manual sequence as selected
+Distance after optimisation
+51.3 km
+method: brute_force
+Distance saved
+2.9 km
+5.4% reduction
+Est. time saved
+75.3 min
+from Google Routes drive times
+Route #35 saved with 3 stops (brute_force).
+Recommended stop sequence
+Brute_force
+#	STOP	LEG	CUMULATIVE	ETA (MIN)
+
+1
+	
+DWR-2026-0107 – Hiba Rekik
+El Attaria
+	8.2 km	8.2 km	17.9
+
+2
+	
+DWR-2026-0145 – Karim Sfari
+Ben Arous · was #3
+	19.1 km	27.3 km	43.7
+
+3
+	
+DWR-2026-0065 – Tarek Khemiri
+La Marsa · was #2
+	24 km	51.3 km	74.2
+Google Maps — live
+⌂
+1
+2
+3
+Map
+Satellite
+Keyboard shortcuts
+Map data ©2026 Google
+Terms
+Depot / origin
+Optimised stop sequence
+Delayed
+Delivered
+SAVINGS DISCLAIMER
+
+Savings are computed from Google Routes API road distances and drive times against the sequence you selected. They are estimates, not measured fuel or cost figures, and assume the same stops are served in a different order.
+
+Algorithm comparison (same stops, same distance model)
+ALGORITHM	DESCRIPTION	TOTAL DISTANCE	VS MANUAL	TIME
+
+—
+Original/Manual
+	—	54.2 km	0 km	149.5 min
+
+—
+Nearest Neighbor
+	—	53.9 km	0 km	114.5 min
+
+—
+Nearest Neighbor + 2-Opt
+	—	51.3 km	0 km	74.2 min
+
+—
+Brute Force (Exact)
+	—	51.3 km	0 km	74.2 min
+Brute force evaluates every possible ordering (factorial growth) and is used exactly up to 8 stops; beyond that Dawra falls back to nearest-neighbour + 2-opt and says so.
+Build another route
+Clear result
+Route optimised — 2.9 km saved (5.4%)

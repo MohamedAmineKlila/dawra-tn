@@ -1,0 +1,128 @@
+DAWRA TN
+دَوْرة تونس
+
+Smarter Routes. Faster Deliveries.
+Better Business.
+
+OPERATIONS
+Dashboard
+Orders
+1
+Route Optimizer
+AI Predictions
+Delivery Schedule
+Tracking
+INTELLIGENCE
+Historical Data
+Analytics
+PROJECT
+Development Journey
+Settings
+MA
+Mohamed Amine Klila
+Admin
+Sign out
+MARCHÉ EXPRESS TUNIS
+Dashboard
+AI Live
+Maps · Google
+1
+MA
+OPERATIONS OVERVIEW
+Good day, Mohamed
+
+Live figures computed from your workspace data. Savings and projections are labelled estimates — Dawra TN never invents numbers.
+
+Refresh
+Optimise a route
+Total deliveries
+260
+10 open · 216 delivered
+On-time rate
+90%
+216 of settled orders on time
+Delayed deliveries
+24
+7 high-risk · 77 medium-risk
+Est. distance saved
+216.7 km
+across 35 optimised routes (estimate)
+Delivery trend
+Last 8 Weeks
+Delay risk mix
+Order status mix
+Delay alerts
+View orders
+ORDER	CUSTOMER	STATUS	RISK
+
+#213
+Megrine
+	Selma Ben Salah	Pending	—
+
+#207
+Megrine
+	Zayneb Bouzid	Delayed	—
+
+#43
+El Manar
+	Amine Ferchichi	Delayed	—
+
+#216
+La Marsa
+	Lina Dhaouadi	Delayed	—
+
+#78
+La Marsa
+	Rania Mansour	Delayed	—
+
+#82
+Ben Arous
+	Karim Sfari	Pending	—
+Recent activity
+AI Live
+Route Optimised route 2026-12-24 (3 stops)
+2026-12-24 · Optimized
+just now
+Route Optimised route 2026-12-24 (3 stops)
+2026-12-24 · Optimized
+just now
+Route Optimised route 2026-12-24 (3 stops)
+2026-12-24 · Optimized
+8 min ago
+Route Optimised route 2026-12-24 (3 stops)
+2026-12-24 · Optimized
+8 min ago
+Route Optimised route 2026-12-24 (3 stops)
+2026-12-24 · Optimized
+11 min ago
+Route Optimised route 2026-12-24 (3 stops)
+2026-12-24 · Optimized
+11 min ago
+Route Optimised route 2026-12-24 (3 stops)
+2026-12-24 · Optimized
+18 min ago
+Route Optimised route 2026-12-24 (3 stops)
+2026-12-24 · Optimized
+19 min ago
+Route Optimised route 2026-12-24 (3 stops)
+2026-12-24 · Optimized
+20 min ago
+Route Optimised route 2026-12-24 (3 stops)
+2026-12-24 · Optimized
+22 min ago
+Estimated savings: 114.63 TND — Estimated from optimised-route savings × configured fuel and labour costs. Not an audited financial figure.
+Breakdown: fuel 22.92 TND + labour 91.71 TND · 379.5 min saved on optimised routes.
+MODULE 4
+AI delay prediction
+
+Live Random Forest model (scikit-learn) is answering predictions.
+
+PROJECT
+Dawra Development Journey
+
+Track the four pitstops — from problem definition to business readiness.
+
+MODULE 9
+Performance analytics
+
+On-time rates, delay distribution, operator comparison and route savings.
