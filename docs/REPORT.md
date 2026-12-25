@@ -41,11 +41,15 @@ system produces honestly labelled as an estimate or a model output.
   the product* as a live Development Journey page (currently 63 %
   complete: P1 ✓, P2 ✓, P3 50 %, P4 0 %).
 
-**What is deliberately not claimed**
+**Early feedback and what is not yet claimed**
 
-No customer feedback, pricing or externally audited savings are asserted
-anywhere. Pitstop 4 (user testing with representative teams) is the
-scheduled place where pilot evidence will be collected.
+Two informal demo sessions were held by phone with one delivery business
+and one independent courier (both anonymous). The early reactions were
+positive about the route comparison and the delay-risk explanations, but
+this is only an early signal. No adoption, customer satisfaction, pricing,
+revenue, or externally audited savings figures are claimed. Structured
+feedback and accuracy measurements are still needed in Pitstop 4.
+
 
 ---
 
@@ -387,25 +391,30 @@ scheduling/tracking/history/analytics closure records.
 
 ---
 
-## 6 · Pitstop 4 — Final Validation & Business Readiness ⏳
+## 6 ? Pitstop 4 ? Final Validation & Business Readiness ?
 
 **Objective:** evaluate the prototype with representative users and
-assess practical business value. **0/10 items — planned, by design.**
+assess practical business value. **0/10 items ? planned, by design.**
 
 | Category | Planned items |
 |---|---|
-| Objectives | Evaluate the AI prediction model · Evaluate route optimisation results |
-| Activities | User testing with representative users · Ususability & feedback collection · limitations & improvement analysis |
-| Deliverables | Final testing report · business impact assessment · deployment & future recommendations |
+| Objectives | Evaluate the AI prediction model ? Evaluate route optimisation results |
+| Activities | User testing with representative users ? Ususability & feedback collection ? limitations & improvement analysis |
+| Deliverables | Final testing report ? business impact assessment ? deployment & future recommendations |
 | Validation | Final readiness assessment |
 | Evidence | Pitstop 4 evidence |
+
+**Evidence (current):** two informal demo sessions took place by phone with
+one delivery business and one independent courier (both anonymous).
+Structured feedback and accuracy measurements are still needed.
 
 **What is already in place to support it:** a stable build with 108/108
 automated checks, workspace data, documented login credentials, the
 pitch deck, and this report. **What it must produce that does not exist
-yet:** real user feedback, real accuracy measurements, validated
+yet:** structured user feedback, real accuracy measurements, validated
 pricing (deliberately absent everywhere so far), and a live Google Maps
 configuration. Until those exist, the project makes no claim about them.
+
 
 ---
 
@@ -549,19 +558,25 @@ All thirteen product pages, captured from the running application at
 
 ### 9.2 Value proposition
 
-1. **See risk before dispatch** — a per-order delay probability with
+1. **See risk before dispatch** ? a per-order delay probability with
    plain-language reasons, instead of discovering lateness via phone
    calls.
-2. **Drive fewer kilometres** — algorithmic stop sequencing with an
+2. **Drive fewer kilometres** ? algorithmic stop sequencing with an
    explicit manual-vs-optimised comparison every time (figures labelled
    as estimates until verified against vehicle telemetry).
-3. **One system of record** — orders, assignments, live status and
+3. **One system of record** ? orders, assignments, live status and
    history replace notebooks and chat threads, making analytics (module
    9) possible at all.
 
-**Evidence status:** value statements 1–3 are supported by the working
-prototype. Customer and pilot evidence is the explicit deliverable of
-Pitstop 4.
+**Early feedback:** Two informal demo sessions were held by phone with one
+delivery business and one independent courier (both anonymous). They gave
+an early positive signal about the clarity of the route comparison and the
+delay-risk explanations. This is not evidence of adoption.
+
+**Evidence status:** early positive signal, not adoption. Value statements
+1?3 are supported by the working prototype. Structured pilot evidence is
+the explicit deliverable of Pitstop 4.
+
 
 ### 9.3 Roadmap
 
@@ -595,26 +610,23 @@ Pitstop 4.
 
 ---
 
-## 11 · Conclusion
+## 11 ? Conclusion
 
 DAWRA TN is a complete, runnable response to a verified problem: Grand
 Tunis delivery SMBs plan in their heads and learn too late. The
 prototype ships all nine required modules on the required stack, a
 reproducibly evaluated delay model, a real optimisation algorithm, and
-an unusually disciplined honesty layer — estimates labelled, model
+an unusually disciplined honesty layer ? estimates labelled, model
 sources disclosed, estimates labelled, methodology progress live
 in the product.
 
 Two of four pitstops are closed with their validation gates passed; the
 prototype pitstop is functional and finishing its evidence; the final
 validation pitstop is queued for exactly the thing the project has been
-careful to sequence properly — contact with pilot users and their own data.
+careful to sequence properly ? contact with pilot users and their own data.
+The early informal demo feedback is a starting point for Pitstop 4, not a
+substitute for structured pilot validation.
 
-**Immediate next steps:** close Pitstop 3's remaining items (testing
-report sign-off, demonstration, evidence), then run Pitstop 4's user
-sessions against the pilot checklist in §6.
-
----
 
 ## Appendix A · Deliverables index
 
@@ -647,8 +659,9 @@ sessions against the pilot checklist in §6.
    not measurements from vehicles.
 4. Model metrics are **held-out test results** from the chronological split
    and are labelled as such wherever they appear (report, UI, deck).
-5. No user feedback, adoption, revenue or pricing figures are claimed;
-   collecting them is Pitstop 4's job.
+5. No adoption, revenue, or pricing figures are claimed. Early informal
+   demo feedback is described in Section 9 and is treated as an early
+   signal only; structured pilot evidence is Pitstop 4's job.
 6. Pitstop progress (63 %) is the project's own recorded status.
 
 ## Appendix C · Reproduction

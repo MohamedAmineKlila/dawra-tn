@@ -17,17 +17,11 @@ the development methodology, visible inside the product itself.
 | Section | Where |
 |---|---|
 | Quick start | below |
-| Architecture | [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) |
-| REST API reference | [`docs/API.md`](docs/API.md) |
-| Testing report | [`docs/TESTING.md`](docs/TESTING.md) |
-| The four pitstops (methodology) | [`docs/PITSTOPS.md`](docs/PITSTOPS.md) |
-| **Full project report (.md + .pdf)** | [`docs/REPORT.md`](docs/REPORT.md) · [`docs/REPORT.pdf`](docs/REPORT.pdf) |
-| AI model report | [`ai-service/reports/MODEL_EVALUATION.md`](ai-service/reports/MODEL_EVALUATION.md) |
-| Dataset analysis (Pitstop 2) | [`ai-service/reports/PITSTOP_2_DATASET_ANALYSIS.md`](ai-service/reports/PITSTOP_2_DATASET_ANALYSIS.md) |
-| Pitch deck (14 slides, .pptx + .pdf) | [`presentation/`](presentation/) |
+| **Full project report (.md + .pdf)** | [`docs/REPORT.md`](docs/REPORT.md) ? [`docs/REPORT.pdf`](docs/REPORT.pdf) |
+| Pitch deck (14 slides, .pptx + .pdf) | [`presentation/DAWRA_TN_Pitch_Deck.pptx`](presentation/DAWRA_TN_Pitch_Deck.pptx) ? [`PDF`](presentation/DAWRA_TN_Pitch_Deck.pdf) |
 | Real app screenshots (all 13 pages) | [`screenshots/`](screenshots/) |
-| Logo assets (mark + lockup) | [`assets/logo-mark.svg`](assets/logo-mark.svg) · [`assets/logo.svg`](assets/logo.svg) |
-| Historical dataset (610 → 601 rows) | [`ai-service/data/historical_deliveries.csv`](ai-service/data/historical_deliveries.csv) |
+| Logo assets (mark + lockup) | [`assets/logo-mark.svg`](assets/logo-mark.svg) ? [`assets/logo.svg`](assets/logo.svg) |
+| Trained delay-risk model | [`ai-service/model.joblib`](ai-service/model.joblib) ? [`ai-service/artifacts/`](ai-service/artifacts/) |
 | Environment template | [`backend/.env.example`](backend/.env.example) |
 
 ---
@@ -147,7 +141,7 @@ cd backend
 npm test          # 108 end-to-end API checks; starts the server if needed
 ```
 
-See [`docs/TESTING.md`](docs/TESTING.md) for the full report.
+
 
 ---
 
@@ -161,7 +155,7 @@ The project is delivered through four sequential pitstops, all visible in-app un
 3. **Prototype Development**
 4. **Final Validation & Business Readiness**
 
-Details, activities, deliverables and evidence: [`docs/PITSTOPS.md`](docs/PITSTOPS.md).
+The methodology progress is also tracked in the app (Development Journey page).
 
 ---
 
